@@ -1,0 +1,6 @@
+Coloca aquí el archivo de la canción:
+
+  rara-bien.mp3
+
+Descarga "Rara Bien" de Rupatrupa y guárdala con ese nombre.
+El reproductor la encontrará automáticamente.

@@ -1,0 +1,5 @@
+Coloca aquí tus fotos (jpg, png, webp...).
+
+Luego edita src/config.js y pon la ruta de cada foto, por ejemplo:
+
+  { src: '/images/foto1.jpg', caption: 'Nuestro primer viaje' },

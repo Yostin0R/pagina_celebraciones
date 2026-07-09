@@ -1,0 +1,10 @@
+Guarda aquí tu video (mp4 recomendado).
+
+Ejemplo:
+  mi-video.mp4
+
+Luego en src/config.js cambia:
+  video: {
+    archivo: '/videos/mi-video.mp4',
+    ...
+  }
